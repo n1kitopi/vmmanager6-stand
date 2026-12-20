@@ -1,0 +1,12 @@
+http://download.ispsystem.com/6/plugins/v4/main/dcidnsmgr_1.1.1.tgz
+http://download.ispsystem.com/6/plugins/v4/main/dcidnsmgr_2026.11201.11123.tgz
+http://download.ispsystem.com/6/plugins/v4/main/dcidnsmgr_2026.11215.10744.tgz
+http://download.ispsystem.com/6/plugins/v4/main/dciipmgr_0.7.0.tgz
+http://download.ispsystem.com/6/plugins/v4/main/dciipmgr_2026.11201.11116.tgz
+http://download.ispsystem.com/6/plugins/v4/main/dciipmgr_2.6.3.tgz
+http://download.ispsystem.com/6/plugins/v4/main/health_checker_1.0.1.tgz
+http://download.ispsystem.com/6/plugins/v4/main/health_checker_1.2.0.tgz
+http://download.ispsystem.com/6/plugins/v4/main/vmdnsmgr_1.2.0.tgz
+http://download.ispsystem.com/6/plugins/v4/main/vmdnsmgr_1.2.2.tgz
+http://download.ispsystem.com/6/plugins/v4/main/vmipmgr_0.7.0.tgz
+http://download.ispsystem.com/6/plugins/v4/main/vmipmgr_2.5.3.tgz

@@ -1,0 +1,29 @@
+{
+    "FORM": {
+      "URL": "Dirección",
+      "USERNAME": "Nombre de usuario",
+      "PASSWORD": "Contraseña",
+      "ERRORS": {
+        "REQUIRED": "Campo obligatorio",
+        "PATTERN": "URL incorrecta"
+      },
+      "PLACEHOLDERS": {
+        "USERNAME": "Nombre de revendedor o usuario",
+        "PASSWORD": "Contraseña"
+      }
+    },
+    "TITLE": "Integración con DNSmanager 6",
+    "NOTE": "Ingrese las credenciales de usuario para conectarse a DNSmanager 6.",
+    "CANCEL": "Abolir",
+    "APPLY": "Solicitar",
+    "API": {
+      "ERRORS": {
+        "USERNAME_OR_PASSWORD": "Nombre de usuario o contraseña incorrectos",
+        "SERVICE_UNAVAILABLE": "Servicio no disponible",
+        "INVALID_ANSWER": "Respuesta incorrecta de DNSmanager 6",
+        "DNSMGR_VERSION": "Versión incorrecta de DNSmanager",
+        "INVALID_USER_LEVEL": "Deben especificarse los datos del usuario o del revendedor para la integración",
+        "API_CONN_PARAMS_NOT_FOUND": "Parámetros de conexión API no encontrados"
+      }
+    }
+  }

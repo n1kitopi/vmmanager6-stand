@@ -1,0 +1,57 @@
+{
+  "author": "ISPsystem",
+  "backend": {
+    "services": [
+      {
+        "compose_file": "docker.yaml",
+        "type": "docker"
+      }
+    ]
+  },
+  "created": "2026-11-23 18:05:07",
+  "frontend": {
+    "components": {
+      "vmdnsmgr-modal-settings": {
+        "hidden": false,
+        "place": "instead",
+        "preload": false,
+        "type": "webcomponent"
+      }
+    }
+  },
+  "hash": "571bc7998e46be75a17f1cba7c83c3753e9c4fdcf4014fe5c34f77e4973165b1",
+  "info": {
+    "en": {
+      "alert": "",
+      "description": "Helps create PTR records automatically on the domain name server",
+      "display_name": "DNSmanager 6",
+      "title": "Integration with DNSmanager 6"
+    },
+    "es": {
+      "alert": "",
+      "description": "Ayuda a crear registros PTR automáticamente en el servidor de nombres de dominio",
+      "display_name": "DNSmanager 6",
+      "title": "Integración con DNSmanager 6"
+    },
+    "ru": {
+      "alert": "",
+      "description": "Обеспечивает автоматическое создание PTR-записей на сервере доменных имен",
+      "display_name": "DNSmanager 6",
+      "title": "Интеграция с DNSmanager 6"
+    }
+  },
+  "intname": "vmdnsplugin",
+  "name": "vmdnsmgr",
+  "product": {
+    "vm": ">=2026.05.1"
+  },
+  "repository": "My Repository. TODO CHANGE",
+  "reset_handler": "dnsproxy/v3/reset",
+  "sign": "DO9RuHONxTD7NbrCC2koWKkbeGWAYCiyP+oCNKv7KSb/wGgx2b2guNbiSH8SvI49enrebZ9LGIAxhR64fxUyBMOxSNxvqMKaKLkrzoJHpyZ9D3hMH6c0C4tcYHAUBN9i5nCygAPFPLtzVwE2gAhdE6fISlQcKUJtiqrZgeEnc+0ZIIbzg64ta4JfqeC3b8NHRoQPQl1dmlJF7Bv64bfv/NS+h0SnwyL+6Myp/4rPJvHTu2hz2e4ThGCsNMP68gnU6etlSG4ipORoG8O604yZYRGzR/+4ZmXHXnU/d7ob7h+W77oZ38nDKIrmF+G4IJArZhwMElcfh0cqWN6RSkZInSDrD6sRMm9lpRlcQARvVNK49gbP0RUD5n8i1HVuYngVmo/8oQ3DdwYWJGTnWKXPtl3XDQzgPT3PzQpRqyGzz8bZGrCTu/uT0A2mA83xaDhiT3iS+8TE3tGm60pHczcsnN9IjKVEKuAjDWeOSZqjGcJCQ9C2EuvqCm7gxdOxTTpMOR0N1V6/DXwOK7rauZoh9aP/WbPwgPLP5KPMNCtxVbIJlGwFR8G6kbh6rSIrieeFHSyfIYFOwgTtpeXUPyMyFECSeJZf2D20pCK20G9Y/Jr5t8Tk/4/w6KJZUz01u+6195E4VAZ9QpEI6+MH71zGlgaZ9l99M1crEBI0DfUZ2Kk=",
+  "tags": [
+    "plugin",
+    "ipmgr6",
+    "dnsmgr"
+  ],
+  "version": "1.2.2"
+}

@@ -1,0 +1,29 @@
+{
+  "FORM": {
+    "URL": "Address",
+    "USERNAME": "Username",
+    "PASSWORD": "Password",
+    "ERRORS": {
+      "REQUIRED": "Required",
+      "PATTERN": "Incorrect URL"
+    },
+    "PLACEHOLDERS": {
+      "USERNAME": "Reseller or user name",
+      "PASSWORD": "Password"
+    }
+  },
+  "TITLE": "Plugin",
+  "CANCEL": "Cancel",
+  "APPLY": "Apply",
+  "API": {
+    "ERRORS": {
+      "USERNAME_OR_PASSWORD": "Incorrect user name or password",
+      "SERVICE_UNAVAILABLE": "Service unavailable",
+      "INVALID_ANSWER": "Incorrect response from DNSmanager 6",
+      "DNSMGR_VERSION": "Incorrect DNSmanager version",
+      "INVALID_USER_LEVEL": "You need to specify user or reseller data for integration",
+      "API_CONN_PARAMS_NOT_FOUND": "API connection parameters not found"
+    }
+  },
+  "NOTE": "Specify the user credentials for connecting to DNSmanager 6."
+}

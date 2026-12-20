@@ -1,0 +1,23 @@
+services:
+  dns_proxy:
+    image: docker-registry.ispsystem.com/team/extra/dns_proxy/debian-12:2.0.7
+    restart: always
+    networks:
+      vm_box_net: null
+    environment:
+      PRODUCT: vm
+      LOG_SETTINGS_FILE_LEVEL: debug
+      PROXY_SERVICE: input:1500
+      DATABASE_TYPE: ${DATABASE_TYPE}
+      DATABASE_NAME: isp
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD}
+      DATABASE_USER: root
+      DATABASE_DRIVER: ${DATABASE_TYPE}
+    depends_on:
+      - ${DATABASE_TYPE}
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "1m"
+        max-file: "10"
+

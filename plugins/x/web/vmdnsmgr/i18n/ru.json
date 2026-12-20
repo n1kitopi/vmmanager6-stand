@@ -1,0 +1,29 @@
+{
+  "FORM": {
+    "URL": "Адрес",
+    "USERNAME": "Имя пользователя",
+    "PASSWORD": "Пароль",
+    "ERRORS": {
+      "REQUIRED": "Обязательное поле",
+      "PATTERN": "Некорректный URL"
+    },
+    "PLACEHOLDERS": {
+      "USERNAME": "Имя реселлера или пользователя",
+      "PASSWORD": "Пароль"
+    }
+  },
+  "TITLE": "Интеграция с DNSmanager 6",
+  "CANCEL": "Отменить",
+  "APPLY": "Применить",
+  "API": {
+    "ERRORS": {
+      "USERNAME_OR_PASSWORD": "Некорректное имя пользователя или пароль",
+      "SERVICE_UNAVAILABLE": "Сервис недоступен",
+      "INVALID_ANSWER": "Некорректный ответ от DNSmanager 6",
+      "DNSMGR_VERSION": "Некорректная версия DNSmanager",
+      "INVALID_USER_LEVEL": "Для интеграции необходимо указать данные пользователя или реселлера",
+      "API_CONN_PARAMS_NOT_FOUND": "Параметры подключения к API не найдены"
+    }
+  },
+  "NOTE": "Укажите данные пользователя для подключения к DNSmanager 6."
+}
